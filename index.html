@@ -33,54 +33,64 @@
 
     <header>
 
-        <nav>
+       <nav>
 
-            <div class="logo">
+    <!-- LOGO -->
+    <div class="logo">
 
-                <a href="#inicio">
+        <a href="#inicio">
 
-                    <img src="img/logo.jpg" alt="Logo Animatoon">
+            <img src="img/logo.jpg" alt="Logo Animatoon">
 
-                </a>
+        </a>
 
-            </div>
+    </div>
 
 
-            <ul>
+    <!-- BOTÓN MENÚ HAMBURGUESA -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
 
-                <li>
-                    <a href="#inicio">
-                        Inicio
-                    </a>
-                </li>
+        <i class="bi bi-list"></i>
 
-                <li>
-                    <a href="#servicios">
-                        Servicios
-                    </a>
-                </li>
+    </button>
 
-                <li>
-                    <a href="#paquetes">
-                        Paquetes
-                    </a>
-                </li>
 
-                <li>
-                    <a href="#galeria">
-                        Galería
-                    </a>
-                </li>
+    <!-- MENÚ -->
+    <ul id="menu">
 
-                <li>
-                    <a href="#contacto">
-                        Contacto
-                    </a>
-                </li>
+        <li>
+            <a href="#inicio">
+                Inicio
+            </a>
+        </li>
 
-            </ul>
+        <li>
+            <a href="#servicios">
+                Servicios
+            </a>
+        </li>
 
-        </nav>
+        <li>
+            <a href="#paquetes">
+                Paquetes
+            </a>
+        </li>
+
+        <li>
+            <a href="#galeria">
+                Galería
+            </a>
+        </li>
+
+        <li>
+            <a href="#contacto">
+                Contacto
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
 
     </header>
 
@@ -622,7 +632,34 @@
 
     </a>
 
+<script>
 
+    const menuToggle = document.getElementById("menu-toggle");
+
+    const menu = document.getElementById("menu");
+
+
+    menuToggle.addEventListener("click", function(){
+
+        menu.classList.toggle("menu-abierto");
+
+    });
+
+
+    const enlacesMenu = menu.querySelectorAll("a");
+
+
+    enlacesMenu.forEach(function(enlace){
+
+        enlace.addEventListener("click", function(){
+
+            menu.classList.remove("menu-abierto");
+
+        });
+
+    });
+
+</script>
 </body>
 
 </html>
