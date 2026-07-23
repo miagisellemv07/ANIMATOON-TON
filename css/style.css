@@ -1558,5 +1558,89 @@ section {
         font-size:30px;
 
     }
+    /* ==========================
+        BOTÓN REGRESAR
+========================== */
+
+.btn-regresar{
+
+    position:absolute;
+
+    left:30px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#8b55d9;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+.btn-regresar i{
+
+    font-size:20px;
+
+}
+
+
+.btn-regresar:hover{
+
+    color:#ff4fa3;
+
+    transform:translateY(-50%) translateX(-5px);
+
+}
+
+
+/* ==========================
+        AJUSTE DEL MENÚ
+========================== */
+
+nav{
+
+    position:relative;
+
+}
+
+
+/* ==========================
+        CELULAR
+========================== */
+
+@media(max-width:768px){
+
+    .btn-regresar{
+
+        left:15px;
+
+        top:50%;
+
+        font-size:14px;
+
+    }
+
+
+    .btn-regresar i{
+
+        font-size:18px;
+
+    }
+
+}
 
 }
