@@ -1160,345 +1160,63 @@ section{
 
 }
 
-
-
 /* ==========================
         TABLET
 ========================== */
 
-@media(max-width:1024px){
+@media (max-width: 1024px){
 
     nav{
-
         padding:0 5%;
-
     }
-
-
 
     ul{
-
         gap:20px;
-
     }
-
-
 
     .hero h1{
-
         font-size:40px;
-
     }
-
-
 
     .logo-principal{
-
         width:220px;
-
         height:220px;
-
     }
-
-
 
     .cards{
-
         gap:20px;
-
     }
-
-
 
     /* RECOMENDACIÓN EN TABLET */
 
     .recomendacion{
-
         gap:30px;
-
     }
-
-
 
     .recomendacion-imagen{
-
         width:50%;
-
     }
-
-
 
     .recomendacion-imagen img{
-
         height:330px;
-
     }
 
-
-
     .recomendacion-card{
-
         width:50%;
-
         padding:30px;
-
     }
 
 }
 
 
-
 /* ==========================
-        CELULAR
-========================== */
-
-@media(max-width:768px){
-
-    nav{
-
-        flex-direction:column;
-
-        height:auto;
-
-        padding:15px;
-
-    }
-
-
-
-    ul{
-
-        flex-direction:column;
-
-        gap:12px;
-
-        margin-top:15px;
-
-        text-align:center;
-
-    }
-
-
-
-    .hero-content{
-
-        padding:30px;
-
-        width:90%;
-
-    }
-
-
-
-    .logo-principal{
-
-        width:180px;
-
-        height:180px;
-
-    }
-
-
-
-    .hero h1{
-
-        font-size:34px;
-
-    }
-
-
-
-    .hero p{
-
-        font-size:18px;
-
-    }
-
-
-
-    .btn{
-
-        width:90%;
-
-        margin:8px auto;
-
-    }
-
-
-
-    .cards{
-
-        flex-direction:column;
-
-        align-items:center;
-
-    }
-
-
-
-    .card,
-    .servicio{
-
-        width:90%;
-
-        max-width:320px;
-
-    }
-
-
-
-    .servicio-link{
-
-        width:90%;
-
-        max-width:320px;
-
-    }
-
-
-
-    .servicio-link .servicio{
-
-        width:100%;
-
-    }
-
-
-
-    .destacado{
-
-        transform:none;
-
-    }
-
-
-
-    .destacado:hover{
-
-        transform:translateY(-10px);
-
-    }
-
-
-
-    .titulo{
-
-        font-size:35px;
-
-    }
-
-
-
-    .bienvenida h2{
-
-        font-size:35px;
-
-    }
-
-
-
-    .bienvenida p{
-
-        font-size:18px;
-
-    }
-
-
-
-    .galeria img{
-
-        width:100%;
-
-        height:auto;
-
-    }
-
-
-
-    /* ==========================
-        RECOMENDACIÓN EN CELULAR
-    ========================== */
-
-    .recomendacion{
-
-        flex-direction:column;
-
-        gap:30px;
-
-        width:100%;
-
-    }
-
-
-
-    .recomendacion-imagen{
-
-        width:100%;
-
-    }
-
-
-
-    .recomendacion-imagen img{
-
-        width:100%;
-
-        height:280px;
-
-    }
-
-
-
-    .recomendacion-card{
-
-        width:100%;
-
-        max-width:500px;
-
-        padding:30px 25px;
-
-    }
-
-
-
-    .recomendacion-card h3{
-
-        font-size:25px;
-
-    }
-
-
-
-    .recomendacion-card p{
-
-        font-size:17px;
-
-    }
-
-
-
-    /* ==========================
-        BOTÓN FLOTANTE
-    ========================== */
-
-    .whatsapp{
-
-        width:60px;
-
-        height:60px;
-
-        right:20px;
-
-        bottom:20px;
-
-        font-size:30px;
-
-    }
-    /* ==========================
         MENÚ HAMBURGUESA
 ========================== */
 
-/* BOTÓN HAMBURGUESA */
+/* 
+   ESTE BOTÓN ESTÁ OCULTO
+   EN COMPUTADORA Y TABLET
+*/
 
 .menu-toggle{
 
@@ -1523,7 +1241,24 @@ section{
         CELULAR
 ========================== */
 
-@media(max-width:768px){
+@media (max-width: 768px){
+
+    /* ==========================
+            MENÚ
+    ========================== */
+
+    nav{
+
+        height:80px;
+
+        padding:0 20px;
+
+        flex-direction:row;
+
+        justify-content:space-between;
+
+    }
+
 
     /* LOGO */
 
@@ -1536,7 +1271,7 @@ section{
     }
 
 
-    /* MOSTRAR BOTÓN */
+    /* MOSTRAR BOTÓN HAMBURGUESA */
 
     .menu-toggle{
 
@@ -1546,10 +1281,12 @@ section{
 
         align-items:center;
 
+        font-size:30px;
+
     }
 
 
-    /* OCULTAR MENÚ */
+    /* MENÚ OCULTO */
 
     nav ul{
 
@@ -1571,6 +1308,8 @@ section{
 
         padding:10px 0;
 
+        margin:0;
+
         box-shadow:0 10px 20px rgba(0,0,0,.15);
 
         z-index:1000;
@@ -1578,7 +1317,7 @@ section{
     }
 
 
-    /* MOSTRAR MENÚ AL HACER CLICK */
+    /* MENÚ ABIERTO */
 
     nav ul.menu-abierto{
 
@@ -1587,7 +1326,7 @@ section{
     }
 
 
-    /* OPCIONES */
+    /* OPCIONES DEL MENÚ */
 
     nav ul li{
 
@@ -1617,6 +1356,223 @@ section{
 
     }
 
-}
+
+    /* ==========================
+            HERO
+    ========================== */
+
+    .hero-content{
+
+        padding:30px;
+
+        width:90%;
+
+    }
+
+
+    .logo-principal{
+
+        width:180px;
+
+        height:180px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+
+    .hero p{
+
+        font-size:18px;
+
+    }
+
+
+    /* ==========================
+            BOTONES
+    ========================== */
+
+    .btn{
+
+        width:90%;
+
+        margin:8px auto;
+
+    }
+
+
+    /* ==========================
+            TARJETAS
+    ========================== */
+
+    .cards{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+    .card,
+    .servicio{
+
+        width:90%;
+
+        max-width:320px;
+
+    }
+
+
+    .servicio-link{
+
+        width:90%;
+
+        max-width:320px;
+
+    }
+
+
+    .servicio-link .servicio{
+
+        width:100%;
+
+    }
+
+
+    /* ==========================
+            PAQUETE DESTACADO
+    ========================== */
+
+    .destacado{
+
+        transform:none;
+
+    }
+
+
+    .destacado:hover{
+
+        transform:translateY(-10px);
+
+    }
+
+
+    /* ==========================
+            TÍTULOS
+    ========================== */
+
+    .titulo{
+
+        font-size:35px;
+
+    }
+
+
+    .bienvenida h2{
+
+        font-size:35px;
+
+    }
+
+
+    .bienvenida p{
+
+        font-size:18px;
+
+    }
+
+
+    /* ==========================
+            GALERÍA
+    ========================== */
+
+    .galeria img{
+
+        width:100%;
+
+        height:auto;
+
+    }
+
+
+    /* ==========================
+            RECOMENDACIÓN
+    ========================== */
+
+    .recomendacion{
+
+        flex-direction:column;
+
+        gap:30px;
+
+        width:100%;
+
+    }
+
+
+    .recomendacion-imagen{
+
+        width:100%;
+
+    }
+
+
+    .recomendacion-imagen img{
+
+        width:100%;
+
+        height:280px;
+
+    }
+
+
+    .recomendacion-card{
+
+        width:100%;
+
+        max-width:500px;
+
+        padding:30px 25px;
+
+    }
+
+
+    .recomendacion-card h3{
+
+        font-size:25px;
+
+    }
+
+
+    .recomendacion-card p{
+
+        font-size:17px;
+
+    }
+
+
+    /* ==========================
+            BOTÓN FLOTANTE
+    ========================== */
+
+    .whatsapp{
+
+        width:60px;
+
+        height:60px;
+
+        right:20px;
+
+        bottom:20px;
+
+        font-size:30px;
+
+    }
 
 }
