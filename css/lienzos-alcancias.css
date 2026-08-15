@@ -1,8 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
 
-
 /* ================================================= */
-/*                  CONFIGURACIÓN                     */
+/*                 CONFIGURACIÓN GENERAL              */
 /* ================================================= */
 
 * {
@@ -12,11 +11,9 @@
     font-family: 'Fredoka', sans-serif;
 }
 
-
 html {
     scroll-behavior: smooth;
 }
-
 
 body {
     background: #fff7fc;
@@ -24,13 +21,10 @@ body {
     overflow-x: hidden;
 }
 
-
 img {
     max-width: 100%;
     display: block;
 }
-
-
 
 /* ================================================= */
 /*                     HEADER                        */
@@ -43,240 +37,166 @@ header {
     z-index: 1000;
 }
 
-
 nav {
     height: 90px;
     background: white;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     position: relative;
-
     box-shadow: 0 5px 20px rgba(0, 0, 0, .15);
 }
-
 
 /* LOGO */
 
 .logo img {
     width: 70px;
     height: 70px;
-
     border-radius: 50%;
     object-fit: cover;
 }
-
-
 
 /* MENÚ */
 
 nav ul {
     position: absolute;
     right: 5%;
-
     display: flex;
     gap: 25px;
-
     list-style: none;
 }
-
 
 nav ul a {
     text-decoration: none;
     color: #8b55d9;
-
     font-weight: 700;
-
     transition: .3s;
 }
-
 
 nav ul a:hover {
     color: #ff4fa3;
 }
-
-
 
 /* BOTÓN REGRESAR */
 
 .btn-regresar {
     position: absolute;
     left: 30px;
-
     display: flex;
     align-items: center;
-
     gap: 8px;
-
     color: #8b55d9;
-
     text-decoration: none;
-
     font-weight: 700;
-
     transition: .3s;
 }
-
 
 .btn-regresar:hover {
     color: #ff4fa3;
     transform: translateX(-4px);
 }
 
-
-
 /* ================================================= */
-/*                      HERO                         */
+/*                       HERO                        */
 /* ================================================= */
 
 .hero-servicio {
     min-height: 90vh;
-
     padding-top: 90px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     text-align: center;
-
     background:
         linear-gradient(
-            rgba(255, 79, 163, .75),
-            rgba(139, 85, 217, .75)
+            rgba(255, 79, 163, .78),
+            rgba(139, 85, 217, .78)
         ),
         url("../img/fondo.png");
-
     background-size: cover;
     background-position: center;
 }
 
-
 .hero-servicio-content {
     width: 90%;
     max-width: 900px;
-
     padding: 55px;
-
     border-radius: 40px;
-
     background: rgba(255, 255, 255, .25);
-
     backdrop-filter: blur(10px);
-
     box-shadow:
         0 20px 50px rgba(0, 0, 0, .15);
 }
-
-
 
 /* ICONO */
 
 .hero-servicio .icono {
     width: 110px;
     height: 110px;
-
     margin: auto;
-
     background: white;
-
     color: #ff4fa3;
-
     border-radius: 50%;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     font-size: 55px;
-
     box-shadow:
         0 10px 25px rgba(0, 0, 0, .15);
 }
-
-
 
 /* TÍTULO */
 
 .hero-servicio h1 {
     margin: 25px 0 15px;
-
     color: white;
-
     font-size: 48px;
-
     line-height: 1.15;
 }
-
-
 
 /* DESCRIPCIÓN */
 
 .hero-servicio p {
     color: white;
-
     font-size: 20px;
-
     line-height: 1.6;
-
     max-width: 750px;
-
     margin: auto;
 }
 
-
-
 /* ================================================= */
-/*                    BOTONES                        */
+/*                     BOTONES                       */
 /* ================================================= */
 
 .btn {
     margin-top: 25px;
-
     display: inline-flex;
-
     align-items: center;
     justify-content: center;
-
     gap: 10px;
-
     padding: 15px 35px;
-
     border-radius: 50px;
-
     background: #ff4fa3;
-
     color: white;
-
     text-decoration: none;
-
     font-weight: 700;
-
     transition: .3s;
-
     box-shadow:
         0 8px 20px rgba(0, 0, 0, .15);
 }
 
-
 .btn:hover {
     transform: translateY(-5px);
-
     box-shadow:
         0 12px 25px rgba(0, 0, 0, .2);
 }
 
-
-
 /* ================================================= */
-/*                 INTRODUCCIÓN                      */
+/*                  INTRODUCCIÓN                     */
 /* ================================================= */
 
 .introduccion {
     padding: 60px 8%;
-
     background:
         linear-gradient(
             135deg,
@@ -285,268 +205,205 @@ nav ul a:hover {
         );
 }
 
-
 .introduccion-contenido {
     max-width: 1000px;
-
     margin: auto;
-
     padding: 35px 45px;
-
     border-radius: 30px;
-
     background: rgba(255, 255, 255, .25);
-
     backdrop-filter: blur(8px);
-
     display: flex;
-
     align-items: center;
-
     gap: 25px;
-
     color: white;
-
     box-shadow:
         0 15px 35px rgba(0, 0, 0, .15);
 }
 
-
-.introduccion-contenido i {
+.introduccion-contenido > i {
     font-size: 55px;
-
     flex-shrink: 0;
 }
 
-
 .introduccion-contenido h2 {
     font-size: 30px;
-
     margin-bottom: 8px;
 }
 
-
 .introduccion-contenido p {
     font-size: 20px;
-
     line-height: 1.6;
-
     font-weight: 600;
 }
 
-
-
 /* ================================================= */
-/*                  PAQUETES                         */
+/*                    PAQUETES                       */
 /* ================================================= */
 
 .paquetes {
     padding: 100px 8%;
-
     background: #b694ff;
 }
 
-
 .titulo {
     text-align: center;
-
     color: white;
-
     font-size: 45px;
-
     margin-bottom: 20px;
 }
 
-
 .subtitulo-servicios {
     text-align: center;
-
     color: white;
-
     max-width: 850px;
-
     margin: 0 auto 60px;
-
     font-size: 20px;
-
     line-height: 1.5;
 }
 
-
-
 /* ================================================= */
-/*                    CARDS                          */
+/*                     TARJETAS                      */
 /* ================================================= */
 
 .cards {
     display: flex;
-
     justify-content: center;
     align-items: stretch;
-
     gap: 35px;
-
     flex-wrap: wrap;
 }
 
-
 .paquete {
-    width: 330px;
-
+    width: 350px;
     background: white;
-
     border-radius: 35px;
-
     overflow: hidden;
-
     padding-bottom: 25px;
-
     display: flex;
-
     flex-direction: column;
-
     position: relative;
-
     box-shadow:
         0 20px 40px rgba(0, 0, 0, .18);
-
     transition: .3s;
 }
 
-
 .paquete:hover {
     transform: translateY(-10px);
-
     box-shadow:
         0 25px 50px rgba(0, 0, 0, .25);
 }
 
-
-
-/* IMAGEN DE LA TARJETA */
+/* IMAGEN */
 
 .paquete-img {
     width: 100%;
-
     height: 220px;
-
     object-fit: cover;
 }
 
-
-
 /* ================================================= */
-/*                     ICONO                         */
+/*                      ICONOS                       */
 /* ================================================= */
 
 .paquete .icono {
     width: 80px;
     height: 80px;
-
     margin: -40px auto 15px;
-
     border-radius: 50%;
-
     background:
         linear-gradient(
             135deg,
             #ff4fa3,
             #8b55d9
         );
-
     color: white;
-
     display: flex;
-
     justify-content: center;
     align-items: center;
-
     font-size: 35px;
-
     border: 5px solid white;
-
     position: relative;
-
     z-index: 2;
 }
 
-
-
 /* ================================================= */
-/*                   TÍTULO CARD                     */
+/*                  TÍTULO TARJETA                   */
 /* ================================================= */
 
 .paquete h3 {
     text-align: center;
-
     color: #8b55d9;
-
-    font-size: 28px;
-
+    font-size: 29px;
     padding: 0 15px;
 }
 
-
-
 /* ================================================= */
-/*                    DURACIÓN                        */
+/*                    DURACIÓN                       */
 /* ================================================= */
 
 .duracion {
     display: flex;
-
     justify-content: center;
     align-items: center;
-
     gap: 8px;
-
     margin-top: 12px;
-
     color: #ff4fa3;
-
     font-weight: 700;
-
     font-size: 17px;
-
     text-align: center;
 }
-
 
 .duracion i {
     font-size: 18px;
 }
 
-
-
 /* ================================================= */
-/*                  CONTENIDO                        */
+/*                 CONTENIDO PAQUETE                 */
 /* ================================================= */
 
 .contenido-paquete {
     flex: 1;
-
     padding: 20px 30px;
 }
 
-
 .contenido-paquete p {
     margin: 14px 0;
-
     font-size: 17px;
-
-    line-height: 1.4;
-
+    line-height: 1.45;
     color: #555;
 }
 
-
 .contenido-paquete i {
     color: #ff4fa3;
-
     margin-right: 7px;
 }
 
+.contenido-paquete hr {
+    border: none;
+    border-top: 2px dashed #e6d8fa;
+    margin: 20px 0;
+}
 
+/* ================================================= */
+/*                       NOTAS                       */
+/* ================================================= */
+
+.nota {
+    margin-top: 18px;
+    padding: 15px;
+    background: #fff0f8;
+    border-left: 5px solid #ff4fa3;
+    border-radius: 12px;
+    color: #8b55d9;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.nota i {
+    color: #ff4fa3;
+    margin-right: 5px;
+}
 
 /* ================================================= */
 /*                BOTÓN MESSENGER                    */
@@ -554,29 +411,22 @@ nav ul a:hover {
 
 .whatsapp-btn {
     width: 85%;
-
     margin: 10px auto 0;
-
     background: #0084ff;
 }
-
 
 .whatsapp-btn:hover {
     background: #006fe6;
 }
 
-
-
 /* ================================================= */
-/*                  DESTACADO                        */
+/*                    DESTACADO                      */
 /* ================================================= */
 
 .destacado {
     border: 5px solid #ff4fa3;
-
     transform: scale(1.02);
 }
-
 
 .destacado:hover {
     transform:
@@ -584,131 +434,114 @@ nav ul a:hover {
         translateY(-10px);
 }
 
-
-
-/* ETIQUETA MÁS POPULAR */
+/* ETIQUETA */
 
 .etiqueta-popular {
     position: absolute;
-
-    top: 18px;
-    right: -38px;
-
+    top: 20px;
+    right: -42px;
     background: #ff4fa3;
-
     color: white;
-
-    padding: 8px 40px;
-
+    padding: 9px 42px;
     transform: rotate(45deg);
-
     font-size: 12px;
-
     font-weight: 700;
-
     z-index: 10;
-
     box-shadow:
         0 5px 15px rgba(0, 0, 0, .15);
 }
 
-
-
 /* ================================================= */
-/*              PAQUETE PERSONALIZADO                */
-/* ================================================= */
-
-.personalizado {
-    border: 4px dashed #8b55d9;
-}
-
-
-.personalizado .icono {
-    background:
-        linear-gradient(
-            135deg,
-            #8b55d9,
-            #ff4fa3
-        );
-}
-
-
-
-/* ================================================= */
-/*                EVENTOS IDEALES                    */
+/*              SECCIÓN BENEFICIOS                   */
 /* ================================================= */
 
 .eventos-ideales {
     padding: 90px 8%;
-
     text-align: center;
-
     background: #fff7fc;
 }
 
-
 .eventos-ideales h2 {
     font-size: 42px;
-
     color: #8b55d9;
-
     margin-bottom: 45px;
 }
 
-
-
-/* LISTA */
-
 .eventos-lista {
     max-width: 1000px;
-
     margin: auto;
-
     display: grid;
-
     grid-template-columns:
         repeat(4, 1fr);
-
     gap: 25px;
 }
 
-
 .eventos-lista div {
     padding: 30px 20px;
-
     background: white;
-
     border-radius: 25px;
-
     color: #8b55d9;
-
     font-size: 18px;
-
     font-weight: 700;
-
     box-shadow:
         0 10px 25px rgba(0, 0, 0, .1);
-
     transition: .3s;
 }
-
 
 .eventos-lista div:hover {
     transform: translateY(-8px);
 }
 
-
 .eventos-lista i {
     display: block;
-
     font-size: 40px;
-
     color: #ff4fa3;
-
     margin-bottom: 15px;
 }
 
+/* ================================================= */
+/*              PERSONALIZACIÓN                     */
+/* ================================================= */
 
+.personalizacion {
+    padding: 70px 8%;
+    background:
+        linear-gradient(
+            135deg,
+            #8b55d9,
+            #ff80bd
+        );
+}
+
+.personalizacion-contenido {
+    max-width: 950px;
+    margin: auto;
+    padding: 35px 45px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, .2);
+    backdrop-filter: blur(8px);
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, .15);
+}
+
+.personalizacion-contenido > i {
+    font-size: 55px;
+    flex-shrink: 0;
+}
+
+.personalizacion-contenido h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.personalizacion-contenido p {
+    font-size: 19px;
+    line-height: 1.5;
+}
 
 /* ================================================= */
 /*                    CONTACTO                       */
@@ -716,46 +549,30 @@ nav ul a:hover {
 
 .contacto {
     padding: 90px 8%;
-
     text-align: center;
-
     background: #ff80bd;
-
     color: white;
 }
 
-
 .contacto h2 {
     font-size: 42px;
-
     margin-bottom: 15px;
 }
 
-
 .contacto p {
     font-size: 20px;
-
     margin: 20px auto;
-
     max-width: 700px;
-
     line-height: 1.5;
 }
-
-
-
-/* BOTÓN SECUNDARIO */
 
 .segundo {
     background: #8b55d9;
 }
 
-
 .segundo:hover {
     background: #7040bd;
 }
-
-
 
 /* ================================================= */
 /*                BOTÓN FLOTANTE                     */
@@ -763,44 +580,28 @@ nav ul a:hover {
 
 .whatsapp {
     position: fixed;
-
     right: 25px;
     bottom: 25px;
-
     width: 65px;
     height: 65px;
-
     border-radius: 50%;
-
     background: #0084ff;
-
     color: white;
-
     display: flex;
-
     justify-content: center;
     align-items: center;
-
     font-size: 35px;
-
     text-decoration: none;
-
     box-shadow:
         0 10px 25px rgba(0, 0, 0, .3);
-
     z-index: 999;
-
     transition: .3s;
 }
 
-
 .whatsapp:hover {
     transform: scale(1.1);
-
     background: #006fe6;
 }
-
-
 
 /* ================================================= */
 /*                     TABLET                        */
@@ -808,19 +609,16 @@ nav ul a:hover {
 
 @media (max-width: 1000px) {
 
+    .cards {
+        gap: 25px;
+    }
+
     .eventos-lista {
         grid-template-columns:
             repeat(2, 1fr);
     }
 
-
-    .cards {
-        gap: 25px;
-    }
-
 }
-
-
 
 /* ================================================= */
 /*                     CELULAR                       */
@@ -828,67 +626,51 @@ nav ul a:hover {
 
 @media (max-width: 768px) {
 
-
     /* HEADER */
 
     nav {
         height: 80px;
     }
 
-
     .logo img {
         width: 60px;
         height: 60px;
     }
 
-
     nav ul {
         display: none;
     }
 
-
     .btn-regresar {
         left: 15px;
-
         font-size: 14px;
     }
-
-
 
     /* HERO */
 
     .hero-servicio {
         min-height: 85vh;
-
         padding-top: 80px;
     }
 
-
     .hero-servicio-content {
         padding: 30px 20px;
-
         border-radius: 30px;
     }
-
 
     .hero-servicio .icono {
         width: 85px;
         height: 85px;
-
         font-size: 42px;
     }
-
 
     .hero-servicio h1 {
         font-size: 34px;
     }
 
-
     .hero-servicio p {
         font-size: 17px;
     }
-
-
 
     /* INTRODUCCIÓN */
 
@@ -896,31 +678,23 @@ nav ul a:hover {
         padding: 45px 5%;
     }
 
-
     .introduccion-contenido {
         flex-direction: column;
-
         text-align: center;
-
         padding: 30px 20px;
     }
 
-
-    .introduccion-contenido i {
+    .introduccion-contenido > i {
         font-size: 45px;
     }
-
 
     .introduccion-contenido h2 {
         font-size: 26px;
     }
 
-
     .introduccion-contenido p {
         font-size: 17px;
     }
-
-
 
     /* PAQUETES */
 
@@ -928,76 +702,81 @@ nav ul a:hover {
         padding: 70px 5%;
     }
 
-
     .titulo {
         font-size: 35px;
     }
 
-
     .subtitulo-servicios {
         font-size: 17px;
-
         margin-bottom: 40px;
     }
 
-
     .cards {
         flex-direction: column;
-
         align-items: center;
     }
 
-
     .paquete {
         width: 95%;
-
-        max-width: 380px;
+        max-width: 390px;
     }
-
 
     .destacado {
         transform: none;
     }
 
-
     .destacado:hover {
         transform: translateY(-10px);
     }
 
-
-
-    /* EVENTOS IDEALES */
+    /* BENEFICIOS */
 
     .eventos-ideales {
         padding: 70px 5%;
     }
 
-
     .eventos-ideales h2 {
         font-size: 35px;
     }
 
-
     .eventos-lista {
         grid-template-columns:
             1fr 1fr;
-
         gap: 15px;
     }
 
-
     .eventos-lista div {
         padding: 25px 10px;
-
         font-size: 16px;
     }
-
 
     .eventos-lista i {
         font-size: 32px;
     }
 
+    /* PERSONALIZACIÓN */
 
+    .personalizacion {
+        padding: 55px 5%;
+    }
+
+    .personalizacion-contenido {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .personalizacion-contenido > i {
+        font-size: 45px;
+    }
+
+    .personalizacion-contenido h2 {
+        font-size: 28px;
+    }
+
+    .personalizacion-contenido p {
+        font-size: 17px;
+    }
 
     /* CONTACTO */
 
@@ -1005,85 +784,71 @@ nav ul a:hover {
         padding: 70px 5%;
     }
 
-
     .contacto h2 {
         font-size: 34px;
     }
 
-
     .contacto p {
         font-size: 17px;
     }
-
-
 
     /* BOTÓN FLOTANTE */
 
     .whatsapp {
         width: 58px;
         height: 58px;
-
         right: 18px;
         bottom: 18px;
-
         font-size: 30px;
     }
 
 }
 
-
-
 /* ================================================= */
-/*               CELULARES PEQUEÑOS                  */
+/*                CELULARES PEQUEÑOS                 */
 /* ================================================= */
 
 @media (max-width: 480px) {
-
 
     .hero-servicio h1 {
         font-size: 29px;
     }
 
-
     .hero-servicio-content {
         width: 94%;
     }
-
 
     .titulo {
         font-size: 31px;
     }
 
-
     .paquete {
         width: 100%;
     }
-
 
     .paquete-img {
         height: 200px;
     }
 
-
     .contenido-paquete {
         padding: 20px;
     }
-
 
     .contenido-paquete p {
         font-size: 16px;
     }
 
-
     .eventos-lista {
         grid-template-columns: 1fr;
     }
 
-
     .etiqueta-popular {
         font-size: 10px;
-
         right: -45px;
+    }
+
+    .nota {
+        font-size: 14px;
     }
 
 }
