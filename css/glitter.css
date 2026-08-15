@@ -1,0 +1,966 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
+
+
+/* ==============================
+        CONFIGURACIÓN GENERAL
+============================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Fredoka',sans-serif;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+    background:#fff7fc;
+    color:#555;
+    overflow-x:hidden;
+}
+
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+
+
+/* ==============================
+            MENÚ
+============================== */
+
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+}
+
+
+
+nav{
+
+    height:90px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+.logo img{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+
+
+nav ul{
+
+    position:absolute;
+
+    right:5%;
+
+    display:flex;
+
+    gap:30px;
+
+    list-style:none;
+
+}
+
+
+
+nav ul a{
+
+    text-decoration:none;
+
+    color:#8b55d9;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+
+
+nav ul a:hover{
+
+    color:#ff4fa3;
+
+}
+
+
+
+.btn-regresar{
+
+    position:absolute;
+
+    left:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#8b55d9;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+
+.btn-regresar:hover{
+
+    color:#ff4fa3;
+
+    transform:translateX(-5px);
+
+}
+
+
+
+
+
+/* ==============================
+            HERO
+============================== */
+
+
+.hero-servicio{
+
+
+    min-height:100vh;
+
+    padding-top:90px;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    text-align:center;
+
+
+
+    background:
+
+    linear-gradient(
+        rgba(255,79,163,.75),
+        rgba(139,85,217,.75)
+    ),
+
+    url("../img/fondo.png");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+.hero-servicio-content{
+
+
+    width:90%;
+
+    max-width:850px;
+
+
+    padding:50px;
+
+
+    border-radius:40px;
+
+
+    background:rgba(255,255,255,.25);
+
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+
+.hero-servicio .icono{
+
+
+    width:100px;
+
+    height:100px;
+
+
+    margin:auto;
+
+
+    border-radius:50%;
+
+
+    background:white;
+
+
+    color:#ff4fa3;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    font-size:55px;
+
+}
+
+
+
+.hero-servicio h1{
+
+
+    margin:25px 0 15px;
+
+
+    color:white;
+
+
+    font-size:50px;
+
+
+    text-shadow:2px 3px #8b55d9;
+
+}
+
+
+
+.hero-servicio p{
+
+
+    color:white;
+
+
+    font-size:21px;
+
+
+    line-height:1.6;
+
+}
+
+
+
+
+
+/* ==============================
+            BOTONES
+============================== */
+
+
+.btn{
+
+
+    margin-top:25px;
+
+
+    padding:15px 35px;
+
+
+    border-radius:50px;
+
+
+    display:inline-flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    gap:10px;
+
+
+    background:#ff4fa3;
+
+
+    color:white;
+
+
+    text-decoration:none;
+
+
+    font-weight:bold;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+
+/* ==============================
+            PAQUETES
+============================== */
+
+
+.paquetes{
+
+
+    padding:100px 8%;
+
+
+    background:#b694ff;
+
+
+}
+
+
+
+.titulo{
+
+
+    text-align:center;
+
+
+    color:white;
+
+
+    font-size:45px;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.subtitulo-servicios{
+
+
+    text-align:center;
+
+
+    color:white;
+
+
+    max-width:850px;
+
+
+    margin:0 auto 60px;
+
+
+    font-size:20px;
+
+
+    line-height:1.5;
+
+
+}
+
+
+
+
+
+
+/* ==============================
+            TARJETAS
+============================== */
+
+
+.cards{
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:stretch;
+
+
+    flex-wrap:wrap;
+
+
+    gap:40px;
+
+
+}
+
+
+
+
+
+.paquete{
+
+
+    width:330px;
+
+
+    min-height:560px;
+
+
+    background:white;
+
+
+    border-radius:35px;
+
+
+    overflow:hidden;
+
+
+    position:relative;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.paquete:hover{
+
+
+    transform:translateY(-12px);
+
+
+}
+
+
+
+.paquete-img{
+
+
+    width:100%;
+
+
+    height:230px;
+
+
+    object-fit:cover;
+
+
+}
+
+
+
+.paquete .icono{
+
+
+    width:80px;
+
+
+    height:80px;
+
+
+    margin:-40px auto 15px;
+
+
+    border-radius:50%;
+
+
+    background:linear-gradient(
+        135deg,
+        #ff4fa3,
+        #8b55d9
+    );
+
+
+    color:white;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    font-size:38px;
+
+
+    border:5px solid white;
+
+
+}
+
+
+
+.paquete h3{
+
+
+    text-align:center;
+
+
+    color:#8b55d9;
+
+
+    font-size:28px;
+
+
+}
+
+
+
+.contenido-paquete{
+
+
+    flex:1;
+
+
+    padding:25px 30px;
+
+
+}
+
+
+
+.contenido-paquete p{
+
+
+    font-size:18px;
+
+
+    margin:15px 0;
+
+
+}
+
+
+
+.contenido-paquete i{
+
+
+    color:#ff4fa3;
+
+
+}
+
+
+
+
+
+
+
+/* ==============================
+        BOTÓN INFORMACIÓN
+============================== */
+
+
+.whatsapp-btn{
+
+
+    width:85%;
+
+
+    margin:20px auto 25px;
+
+
+    background:#0084ff;
+
+
+}
+
+
+
+.whatsapp-btn:hover{
+
+
+    background:#006fe6;
+
+
+}
+
+
+
+
+
+
+
+/* ==============================
+        DESTACADO
+============================== */
+
+
+.destacado{
+
+
+    border:5px solid #ff4fa3;
+
+
+}
+
+
+
+.destacado::before{
+
+
+    content:"MÁS POPULAR";
+
+
+    position:absolute;
+
+
+    top:22px;
+
+
+    right:-45px;
+
+
+    background:#ff4fa3;
+
+
+    color:white;
+
+
+    padding:8px 45px;
+
+
+    transform:rotate(45deg);
+
+
+    font-size:12px;
+
+
+    font-weight:bold;
+
+
+    z-index:5;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==============================
+            CONTACTO
+============================== */
+
+
+.contacto{
+
+
+    padding:90px 8%;
+
+
+    text-align:center;
+
+
+    background:#ff80bd;
+
+
+    color:white;
+
+
+}
+
+
+
+.contacto h2{
+
+
+    font-size:42px;
+
+
+}
+
+
+
+.contacto p{
+
+
+    margin:20px;
+
+
+    font-size:20px;
+
+
+}
+
+
+
+.segundo{
+
+
+    background:#8b55d9;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==============================
+        BOTÓN FLOTANTE
+============================== */
+
+
+.whatsapp{
+
+
+    position:fixed;
+
+
+    right:25px;
+
+
+    bottom:25px;
+
+
+    width:65px;
+
+
+    height:65px;
+
+
+    border-radius:50%;
+
+
+    background:#0084ff;
+
+
+    color:white;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    font-size:35px;
+
+
+    text-decoration:none;
+
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+
+    animation:pulso 2s infinite;
+
+
+}
+
+
+
+@keyframes pulso{
+
+
+50%{
+
+    transform:scale(1.1);
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* ==============================
+            CELULAR
+============================== */
+
+
+@media(max-width:768px){
+
+
+
+nav{
+
+    height:80px;
+
+}
+
+
+
+.logo img{
+
+
+    width:60px;
+
+
+    height:60px;
+
+
+}
+
+
+
+nav ul{
+
+
+    display:none;
+
+
+}
+
+
+
+.btn-regresar{
+
+
+    left:15px;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+.hero-servicio{
+
+
+    padding-top:80px;
+
+
+}
+
+
+
+.hero-servicio-content{
+
+
+    padding:30px;
+
+
+}
+
+
+
+.hero-servicio h1{
+
+
+    font-size:35px;
+
+
+}
+
+
+
+.hero-servicio p{
+
+
+    font-size:18px;
+
+
+}
+
+
+
+.cards{
+
+
+    flex-direction:column;
+
+
+    align-items:center;
+
+
+}
+
+
+
+.paquete{
+
+
+    width:95%;
+
+
+}
+
+
+
+.titulo{
+
+
+    font-size:35px;
+
+
+}
+
+
+
+}
